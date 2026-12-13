@@ -1,0 +1,6 @@
+# Scraping Tools Guide
+> Tool-selection guide (Agent-Reach/yt-dlp, Scrapling, Patchright network listening) with generic examples against practice sites. No vendored third-party code. Responsible use: APIs first, respect robots.txt/terms/rate limits, no bypassing access controls.
+- README.md: decision table and attribution
+- docs/TOOL_NOTES.md: per-tool notes and gotchas
+- docs/ARCHITECTURE.md: how the pieces fit
+- examples/scrapling_basics.py, examples/network_listener.js
